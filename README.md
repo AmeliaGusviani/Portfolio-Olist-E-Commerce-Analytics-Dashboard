@@ -1,5 +1,6 @@
 # Olist E-Commerce Analytics Dashboard
 
+[Download Excel Dashboard] | https://tinyurl.com/yddk6u8j
 Data Analysis · E-Commerce Analytics · Excel Dashboard
 
 ## 01. Project Overview
